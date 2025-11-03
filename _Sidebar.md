@@ -4,7 +4,7 @@
 - **misc**
   - [[test|test]]
 - **rules**
-  - [[絆ルールver2.00]]
+  - [[絆ルールver2.00|目的]]
 
 ---
 [🏠 Back to Home](Home)
